@@ -9,4 +9,4 @@
 * Introduced the `winSplitViewCommand` binding. ([2b3445e](https://github.com/winjs/knockout-winjs/commit/2b3445eda8a3cedee3816544b5431e5d5d2b2279))
 
 # v1.0
-* Updated to support WinJS 4.1 ([0a8acdf](https://github.com/winjs/angular-winjs/commit/0a8acdffd225d3c9eae1f4482b5cd7c4252a5bf0))
+* Updated to support WinJS 4.1 ([0a8acdf](https://github.com/winjs/knockout-winjs/commit/0a8acdffd225d3c9eae1f4482b5cd7c4252a5bf0))
